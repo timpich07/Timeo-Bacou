@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Timéo Bacou Corbière — Portfolio BTS SIO</title>
+  <!-- Google Fonts : Playfair Display (display) + Outfit (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <!-- Nav sticky avec logo à gauche et liens à droite, menu hamburger en mobile -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <!-- Logo / initiales cliquables -->
+      <a href="#hero" class="nav-logo">TBC<span class="nav-logo-dot">.</span></a>
+
+      <!-- Bouton hamburger visible uniquement en mobile -->
+      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+
+      <!-- Liste des liens de navigation -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#presentation" class="nav-link">Présentation</a></li>
+        <li><a href="#bts" class="nav-link">BTS SIO</a></li>
+        <li><a href="#activites" class="nav-link">Activités</a></li>
+        <li><a href="#projets" class="nav-link">Projets</a></li>
+        <li><a href="#competences" class="nav-link">Compétences</a></li>
+        <li><a href="#veille" class="nav-link">Veille</a></li>
+        <li><a href="#contact" class="nav-link nav-link-cta">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <!-- Section d'accroche avec image de fond Unsplash + overlay + texte centré -->
+  <section class="hero" id="hero">
+    <!-- Overlay sombre sur l'image de fond (défini en CSS via background-image) -->
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+      <h1 class="hero-title">
+        Timéo<br />
+        <span class="hero-title-accent">Bacou Corbière</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Étudiant BTS SIO · Option SISR<br />
+        Réseaux, systèmes & infrastructure
+      </p>
+
+      <!-- Deux boutons d'appel à l'action -->
+      <div class="hero-actions">
+        <a href="#projets" class="btn btn-primary">Voir mes projets</a>
+        <a href="#contact" class="btn btn-outline">Me contacter</a>
+        <a href="CV_Timeo_Bacou_Corbiere.pdf" download class="btn btn-cv">📄 Télécharger mon CV</a>
+      </div>
+
+      <!-- Stats rapides -->
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number">3</span>
+          <span class="stat-label">Stages réalisés</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">2025</span>
+          <span class="stat-label">BTS SIO en cours</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">SISR</span>
+          <span class="stat-label">Option réseau</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Indicateur de scroll -->
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===================== PRÉSENTATION ===================== -->
+  <!-- Deux cartes côte à côte : infos perso + parcours scolaire -->
+  <section class="section" id="presentation">
+    <div class="container">
+      <h2 class="section-title">Présentation</h2>
+      <p class="section-subtitle">Qui suis-je ?</p>
+
+      <div class="presentation-grid">
+
+        <!-- Carte 1 : Infos personnelles -->
+        <div class="card card-perso">
+          <div class="card-icon">👤</div>
+          <h3 class="card-title">Informations personnelles</h3>
+          <ul class="info-list">
+            <li>
+              <span class="info-label">Âge</span>
+              <span class="info-value">18 ans</span>
+            </li>
+            <li>
+              <span class="info-label">Localisation</span>
+              <span class="info-value">Verrières-le-Buisson, Île-de-France</span>
+            </li>
+            <li>
+              <span class="info-label">Formation</span>
+              <span class="info-value">BTS SIO option SISR — 1ère année</span>
+            </li>
+            <li>
+              <span class="info-label">Établissement</span>
+              <span class="info-value">Lycée Vilgénis, Massy</span>
+            </li>
+            <li>
+              <span class="info-label">Certification</span>
+              <span class="info-value">Certification Pix</span>
+            </li>
+            <li>
+              <span class="info-label">Permis</span>
+              <span class="info-value">Permis B</span>
+            </li>
+            <li>
+              <span class="info-label">Langues</span>
+              <span class="info-value">Français (natif) · Anglais (intermédiaire LV1)</span>
+            </li>
+            <li>
+              <span class="info-label">Email</span>
+              <span class="info-value">timeojedi@gmail.com</span>
+            </li>
+            <li>
+              <span class="info-label">GitHub</span>
+              <!-- Lien externe GitHub -->
+              <a href="https://github.com/timpich07/timpich" target="_blank" rel="noopener" class="info-link">timpich07</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Carte 2 : Parcours scolaire chronologique -->
+        <div class="card card-parcours">
+          <div class="card-icon">🎓</div>
+          <h3 class="card-title">Parcours scolaire</h3>
+
+          <!-- Timeline verticale -->
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2025 – 2026</span>
+                <strong>BTS SIO – option SISR</strong>
+                <p>Lycée Vilgénis, Massy</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2024 – 2025</span>
+                <strong>Terminale Bac Pro Systèmes Numériques – option RISC</strong>
+                <p>Lycée Vilgénis, Massy</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2022 – 2024</span>
+                <strong>Seconde &amp; Première Pro – Transition Numérique et Énergétique</strong>
+                <p>Lycée Vilgénis, Massy</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2021 – 2022</span>
+                <strong>Diplôme National du Brevet (DNB)</strong>
+                <p>Collège Jean Moulin, Verrières-le-Buisson</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== BTS SIO ===================== -->
+  <!-- 4 cartes expliquant la formation, l'option SISR, l'épreuve E4 et les débouchés -->
+  <section class="section section-dark" id="bts">
+    <div class="container">
+      <h2 class="section-title section-title-light">Le BTS SIO</h2>
+      <p class="section-subtitle section-subtitle-light">Services Informatiques aux Organisations</p>
+
+      <div class="bts-grid">
+
+        <!-- Carte : La formation -->
+        <div class="bts-card">
+          <div class="bts-card-number">01</div>
+          <h3 class="bts-card-title">La formation</h3>
+          <p class="bts-card-text">
+            Le BTS SIO forme des techniciens capables d'assurer le support, la gestion et l'évolution
+            des systèmes d'information d'une organisation. En 2 ans, on acquiert des compétences
+            techniques et organisationnelles solides.
+          </p>
+        </div>
+
+        <!-- Carte : Option SISR -->
+        <div class="bts-card bts-card-accent">
+          <div class="bts-card-number">02</div>
+          <h3 class="bts-card-title">Option SISR</h3>
+          <p class="bts-card-text">
+            <strong>Solutions d'Infrastructure, Systèmes et Réseaux.</strong><br />
+            Focus sur l'administration réseau, la sécurité des systèmes, la virtualisation,
+            la gestion des serveurs et le déploiement d'infrastructures.
+          </p>
+        </div>
+
+        <!-- Carte : Épreuve E4 -->
+        <div class="bts-card">
+          <div class="bts-card-number">03</div>
+          <h3 class="bts-card-title">Épreuve E5</h3>
+          <p class="bts-card-text">
+            L'E5 est une épreuve professionnelle basée sur un portfolio de situations professionnelles
+            réelles (stage, TP). Elle évalue la capacité à analyser, réaliser et documenter des
+            activités liées au référentiel BTS SIO.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ACTIVITÉS (référentiel BTS SIO) ===================== -->
+  <!-- 6 domaines officiels du référentiel BTS SIO -->
+  <section class="section" id="activites">
+    <div class="container">
+      <h2 class="section-title">Activités professionnelles</h2>
+      <p class="section-subtitle">Les 6 domaines du référentiel BTS SIO</p>
+
+      <div class="activites-grid">
+
+        <!-- Domaine 1 -->
+        <div class="activite-card">
+          <div class="activite-icon">🗄️</div>
+          <h3 class="activite-title">Gérer le patrimoine informatique</h3>
+          <p class="activite-desc">Inventaire, maintenance et suivi du parc informatique d'une organisation.</p>
+          <div class="activite-outils">
+            <span class="tag">GLPI</span>
+            <span class="tag">OCS Inventory</span>
+            <span class="tag">Excel</span>
+          </div>
+          <p class="activite-realisation">
+            🏢 Maintenance du parc PC lors des stages chez Majorian et Asitec : recensement du matériel,
+            mise à jour des fiches équipement.
+          </p>
+        </div>
+
+        <!-- Domaine 2 -->
+        <div class="activite-card">
+          <div class="activite-icon">🔧</div>
+          <h3 class="activite-title">Répondre aux incidents</h3>
+          <p class="activite-desc">Diagnostic, résolution et suivi des incidents utilisateurs (niveau 1 et 2).</p>
+          <div class="activite-outils">
+            <span class="tag">Ticketing</span>
+            <span class="tag">Remote Desktop</span>
+            <span class="tag">Diagnostic réseau</span>
+          </div>
+          <p class="activite-realisation">
+            🏢 Support aux collaborateurs chez Majorian Issy-les-Moulineaux : dépannage postes de travail,
+            aide utilisateurs, résolution d'incidents matériels.
+          </p>
+        </div>
+
+        <!-- Domaine 3 -->
+        <div class="activite-card">
+          <div class="activite-icon">🌐</div>
+          <h3 class="activite-title">Présence en ligne</h3>
+          <p class="activite-desc">Mise en place et gestion de la présence numérique de l'organisation.</p>
+          <div class="activite-outils">
+            <span class="tag">HTML/CSS</span>
+            <span class="tag">CMS</span>
+            <span class="tag">DNS</span>
+          </div>
+          <p class="activite-realisation">
+            🎓 Réalisation de ce portfolio dans le cadre du BTS SIO pour présenter mes travaux et compétences.
+          </p>
+        </div>
+
+        <!-- Domaine 4 -->
+        <div class="activite-card">
+          <div class="activite-icon">📋</div>
+          <h3 class="activite-title">Travailler en mode projet</h3>
+          <p class="activite-desc">Planification, suivi et livraison de projets informatiques en équipe.</p>
+          <div class="activite-outils">
+            <span class="tag">Gantt</span>
+            <span class="tag">Git</span>
+            <span class="tag">GitHub</span>
+          </div>
+          <p class="activite-realisation">
+            🎓 Projets réalisés en cours : organisation en binôme/groupe, gestion de versions avec Git,
+            documentation des étapes.
+          </p>
+        </div>
+
+        <!-- Domaine 5 -->
+        <div class="activite-card">
+          <div class="activite-icon">🔒</div>
+          <h3 class="activite-title">Mettre en place un service informatique</h3>
+          <p class="activite-desc">Installation, configuration et sécurisation de services réseau et systèmes.</p>
+          <div class="activite-outils">
+            <span class="tag">Linux</span>
+            <span class="tag">Firewall</span>
+            <span class="tag">Switch</span>
+            <span class="tag">DHCP/DNS</span>
+          </div>
+          <p class="activite-realisation">
+            🏢 Configuration de switches et pare-feux chez Asitec Antony · Installation et mise en service
+            de postes (Office, antivirus, Dropbox).
+          </p>
+        </div>
+
+        <!-- Domaine 6 -->
+        <div class="activite-card">
+          <div class="activite-icon">📈</div>
+          <h3 class="activite-title">Développement professionnel</h3>
+          <p class="activite-desc">Veille technologique, autoformation et montée en compétences continue.</p>
+          <div class="activite-outils">
+            <span class="tag">Veille IT</span>
+            <span class="tag">LinkedIn</span>
+            <span class="tag">GitHub</span>
+          </div>
+          <p class="activite-realisation">
+            📚 Suivi régulier des actualités cybersécurité et réseaux · Pratique Linux en environnement
+            professionnel et scolaire.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJETS ===================== -->
+  <!-- Liste verticale : image gauche, description centre, badge droite -->
+  <section class="section section-dark" id="projets">
+    <div class="container">
+      <h2 class="section-title section-title-light">Projets</h2>
+      <p class="section-subtitle section-subtitle-light">Ce que j'ai réalisé</p>
+
+      <div class="projets-list">
+
+        <!-- Projet 0 : Job étudiant -->
+        <article class="projet-item">
+          <div class="projet-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=400&q=80"
+              alt="Job étudiant caisse supermarché"
+              class="projet-img"
+              loading="lazy"
+            />
+          </div>
+          <div class="projet-body">
+            <h3 class="projet-title">Job étudiant — Intermarché</h3>
+            <p class="projet-desc">
+              Hôte d'accueil, tenue de caisse et facing en grande distribution.
+              Gestion du contact client, rigueur et organisation en environnement dynamique.
+            </p>
+            <div class="projet-tags">
+              <span class="tag">Accueil client</span>
+              <span class="tag">Caisse</span>
+              <span class="tag">Facing</span>
+            </div>
+          </div>
+          <div class="projet-badge badge-perso">2026</div>
+        </article>
+
+        <!-- Projet 1 -->
+        <article class="projet-item">
+          <!-- Image du projet (Unsplash libre de droits - réseau/switch) -->
+          <div class="projet-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400&q=80"
+              alt="Configuration switch réseau"
+              class="projet-img"
+              loading="lazy"
+            />
+          </div>
+          <div class="projet-body">
+            <h3 class="projet-title">Configuration de switches &amp; pare-feux</h3>
+            <p class="projet-desc">
+              Mise en place de la configuration réseau de switchs managés et de pare-feux
+              en environnement professionnel. Création de VLANs, règles de filtrage,
+              test de connectivité et documentation des configurations.
+            </p>
+            <div class="projet-tags">
+              <span class="tag">Switch</span>
+              <span class="tag">Firewall</span>
+              <span class="tag">VLAN</span>
+              <span class="tag">Réseau</span>
+            </div>
+          </div>
+          <!-- Badge contexte -->
+          <div class="projet-badge badge-stage">Stage</div>
+        </article>
+
+        <!-- Projet 2 -->
+        <article class="projet-item">
+          <!-- Image Unsplash - maintenance PC / atelier -->
+          <div class="projet-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=400&q=80"
+              alt="Maintenance PC en atelier"
+              class="projet-img"
+              loading="lazy"
+            />
+          </div>
+          <div class="projet-body">
+            <h3 class="projet-title">Maintenance &amp; déploiement de postes</h3>
+            <p class="projet-desc">
+              Installation et mise en service de postes informatiques pour des collaborateurs :
+              déploiement d'OS, installation de logiciels (Office, antivirus, Dropbox),
+              réparation matérielle en atelier et accompagnement utilisateurs.
+            </p>
+            <div class="projet-tags">
+              <span class="tag">Windows</span>
+              <span class="tag">Office 365</span>
+              <span class="tag">Antivirus</span>
+              <span class="tag">Support</span>
+            </div>
+          </div>
+          <div class="projet-badge badge-stage">Stage</div>
+        </article>
+
+        <!-- Projet 3 -->
+        <article class="projet-item">
+          <!-- Image Unsplash - hôpital / infrastructure -->
+          <div class="projet-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=400&q=80"
+              alt="Infrastructure informatique hospitalière"
+              class="projet-img"
+              loading="lazy"
+            />
+          </div>
+          <div class="projet-body">
+            <h3 class="projet-title">Déploiement infrastructure – Groupe Hospitalier Saint-Joseph</h3>
+            <p class="projet-desc">
+              Implantation et raccordement de matériels informatiques au sein d'un environnement
+              hospitalier. Mise en service d'équipements, paramétrage de base et validation
+              des installations avec tests de fonctionnement.
+            </p>
+            <div class="projet-tags">
+              <span class="tag">Infrastructure</span>
+              <span class="tag">Câblage</span>
+              <span class="tag">Mise en service</span>
+              <span class="tag">Tests</span>
+            </div>
+          </div>
+          <div class="projet-badge badge-stage">Stage</div>
+        </article>
+
+        <!-- Projet 4 - TP scolaire Linux -->
+        <article class="projet-item">
+          <!-- Image Unsplash - terminal Linux -->
+          <div class="projet-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1629654297299-c8506221ca97?w=400&q=80"
+              alt="Terminal Linux"
+              class="projet-img"
+              loading="lazy"
+            />
+          </div>
+          <div class="projet-body">
+            <h3 class="projet-title">Administration Linux – Travaux pratiques BTS</h3>
+            <p class="projet-desc">
+              Travaux pratiques en environnement Linux : gestion des utilisateurs, droits et permissions,
+              configuration de services réseau (SSH, DHCP, DNS), scripting shell basique
+              et administration système en ligne de commande.
+            </p>
+            <div class="projet-tags">
+              <span class="tag">Linux</span>
+              <span class="tag">Shell</span>
+              <span class="tag">SSH</span>
+              <span class="tag">Administration</span>
+            </div>
+          </div>
+          <div class="projet-badge badge-tp">TP scolaire</div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== COMPÉTENCES ===================== -->
+  <!-- Tags groupés par domaine, sans barres visuelles -->
+  <section class="section" id="competences">
+    <div class="container">
+      <h2 class="section-title">Compétences</h2>
+      <p class="section-subtitle">Mes domaines de maîtrise</p>
+
+      <div class="competences-grid">
+
+        <!-- Domaine : Systèmes & Réseau -->
+        <div class="competence-group">
+          <h3 class="competence-group-title">
+            <span class="competence-dot"></span>
+            Systèmes &amp; Réseau
+          </h3>
+          <div class="tags-wrap">
+            <span class="tag tag-primary">Linux</span>
+            <span class="tag tag-primary">Windows</span>
+            <span class="tag tag-primary">Switch</span>
+            <span class="tag tag-primary">Pare-feu</span>
+            <span class="tag tag-primary">VLAN</span>
+            <span class="tag tag-primary">DHCP</span>
+            <span class="tag tag-primary">DNS</span>
+            <span class="tag tag-primary">SSH</span>
+          </div>
+        </div>
+
+        <!-- Domaine : Sécurité -->
+        <div class="competence-group">
+          <h3 class="competence-group-title">
+            <span class="competence-dot competence-dot-green"></span>
+            Sécurité
+          </h3>
+          <div class="tags-wrap">
+            <span class="tag tag-green">Firewall</span>
+            <span class="tag tag-green">Antivirus</span>
+            <span class="tag tag-green">Filtrage réseau</span>
+            <span class="tag tag-green">Droits Linux</span>
+          </div>
+        </div>
+
+        <!-- Domaine : Support & Maintenance -->
+        <div class="competence-group">
+          <h3 class="competence-group-title">
+            <span class="competence-dot"></span>
+            Support &amp; Maintenance
+          </h3>
+          <div class="tags-wrap">
+            <span class="tag tag-primary">Maintenance PC</span>
+            <span class="tag tag-primary">Déploiement OS</span>
+            <span class="tag tag-primary">Office 365</span>
+            <span class="tag tag-primary">Support utilisateur</span>
+            <span class="tag tag-primary">Diagnostic</span>
+          </div>
+        </div>
+
+        <!-- Domaine : Outils & Dev -->
+        <div class="competence-group">
+          <h3 class="competence-group-title">
+            <span class="competence-dot competence-dot-green"></span>
+            Outils &amp; Dev
+          </h3>
+          <div class="tags-wrap">
+            <span class="tag tag-green">Git</span>
+            <span class="tag tag-green">GitHub</span>
+            <span class="tag tag-green">HTML/CSS</span>
+            <span class="tag tag-green">Shell Bash</span>
+            <span class="tag tag-green">GLPI</span>
+          </div>
+        </div>
+
+        <!-- Domaine : Soft skills -->
+        <div class="competence-group">
+          <h3 class="competence-group-title">
+            <span class="competence-dot"></span>
+            Savoir-être
+          </h3>
+          <div class="tags-wrap">
+            <span class="tag tag-primary">Esprit d'équipe</span>
+            <span class="tag tag-primary">Autonomie</span>
+            <span class="tag tag-primary">Organisation</span>
+            <span class="tag tag-primary">Ponctualité</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== VEILLE TECHNOLOGIQUE ===================== -->
+  <section class="section section-dark" id="veille">
+    <div class="container">
+      <h2 class="section-title section-title-light">Veille technologique</h2>
+      <p class="section-subtitle section-subtitle-light">Sujet : L'évolution des menaces réseau et des solutions de pare-feu en entreprise</p>
+
+      <!-- Délimitation du sujet -->
+      <div class="veille-sujet">
+        <div class="veille-sujet-block">
+          <h3 class="veille-sujet-title">📌 Périmètre du sujet</h3>
+          <p>
+            Cette veille porte sur l'évolution des cybermenaces ciblant les infrastructures réseau
+            (intrusions, malwares, attaques DDoS) et sur les solutions de pare-feu
+            (next-generation firewall, pare-feu applicatif) utilisées en entreprise pour s'en protéger.
+            Elle exclut la sécurité des postes individuels et se concentre sur la couche réseau/infrastructure.
+          </p>
+        </div>
+        <div class="veille-sujet-block">
+          <h3 class="veille-sujet-title">🔑 Mots-clés</h3>
+          <div class="tags-wrap" style="margin-top:0.5rem">
+            <span class="tag tag-outline">NGFW</span>
+            <span class="tag tag-outline">pare-feu entreprise</span>
+            <span class="tag tag-outline">cybermenaces réseau</span>
+            <span class="tag tag-outline">DDoS</span>
+            <span class="tag tag-outline">intrusion réseau</span>
+            <span class="tag tag-outline">firewall règles filtrage</span>
+            <span class="tag tag-outline">CVE réseau</span>
+            <span class="tag tag-outline">ANSSI alertes</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 fiches de veille -->
+      <div class="veille-grid">
+
+        <div class="veille-card">
+          <div class="veille-icon">🛡️</div>
+          <h3 class="veille-card-title">Menaces réseau actuelles</h3>
+          <p class="veille-card-text">
+            Suivi des nouvelles attaques ciblant les infrastructures réseau : ransomwares,
+            attaques DDoS, exploits de failles sur équipements réseau (routeurs, switches, firewalls).
+            Lecture régulière des bulletins CVE et alertes ANSSI.
+          </p>
+          <div class="veille-sources">
+            <span class="tag tag-outline">ANSSI</span>
+            <span class="tag tag-outline">CVE Details</span>
+            <span class="tag tag-outline">The Hacker News</span>
+          </div>
+        </div>
+
+        <div class="veille-card">
+          <div class="veille-icon">🔥</div>
+          <h3 class="veille-card-title">Évolution des pare-feux</h3>
+          <p class="veille-card-text">
+            Veille sur les pare-feux nouvelle génération (NGFW) : Palo Alto, Fortinet, pfSense.
+            Suivi des mises à jour de règles de filtrage, des nouvelles fonctionnalités
+            IDS/IPS et de l'intégration avec les solutions cloud.
+          </p>
+          <div class="veille-sources">
+            <span class="tag tag-outline">Fortinet Blog</span>
+            <span class="tag tag-outline">pfSense Docs</span>
+            <span class="tag tag-outline">Palo Alto Unit42</span>
+          </div>
+        </div>
+
+        <div class="veille-card">
+          <div class="veille-icon">📡</div>
+          <h3 class="veille-card-title">Bonnes pratiques &amp; normes</h3>
+          <p class="veille-card-text">
+            Suivi des recommandations officielles pour la sécurisation des réseaux en entreprise :
+            guides ANSSI, normes ISO 27001, bonnes pratiques de segmentation réseau et de politique de filtrage.
+          </p>
+          <div class="veille-sources">
+            <span class="tag tag-outline">ANSSI Guides</span>
+            <span class="tag tag-outline">ISO 27001</span>
+            <span class="tag tag-outline">NIST</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Stratégie de curation -->
+      <div class="certif-section">
+        <h3 class="certif-title">⚙️ Stratégie de curation</h3>
+        <p style="color:rgba(232,234,242,0.6); margin-bottom:1.5rem; font-size:0.95rem; line-height:1.75;">
+          L'information vient à moi via des agrégateurs de flux RSS — je ne cherche pas activement,
+          je reçois automatiquement les nouvelles publications de mes sources.
+        </p>
+        <div class="certif-list">
+          <div class="certif-item">
+            <span class="certif-badge">📥</span>
+            <div>
+              <strong>Feedly</strong>
+              <p>Agrégateur RSS principal — flux ANSSI, The Hacker News, Fortinet Blog regroupés en un seul endroit</p>
+            </div>
+          </div>
+          <div class="certif-item">
+            <span class="certif-badge">📥</span>
+            <div>
+              <strong>Inoreader</strong>
+              <p>Agrégateur alternatif avec filtres par mots-clés pour trier automatiquement les articles pertinents</p>
+            </div>
+          </div>
+          <div class="certif-item">
+            <span class="certif-badge">🎯</span>
+            <div>
+              <strong>Certifications visées</strong>
+              <p>CompTIA Security+ · CompTIA Network+ · Cisco CCNA — en lien direct avec le sujet de veille</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <!-- Coordonnées uniquement -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section-title">Contact</h2>
+      <p class="section-subtitle">Me retrouver en ligne</p>
+
+      <div class="contact-simple">
+
+        <!-- Cartes de coordonnées -->
+        <div class="contact-cards">
+          <a href="mailto:timeojedi@gmail.com" class="contact-card">
+            <span class="contact-ico">📧</span>
+            <div>
+              <span class="contact-card-label">Email</span>
+              <span class="contact-card-value">timeojedi@gmail.com</span>
+            </div>
+          </a>
+          <a href="tel:+33783900669" class="contact-card">
+            <span class="contact-ico">📱</span>
+            <div>
+              <span class="contact-card-label">Téléphone</span>
+              <span class="contact-card-value">07 83 90 06 69</span>
+            </div>
+          </a>
+          <div class="contact-card">
+            <span class="contact-ico">📍</span>
+            <div>
+              <span class="contact-card-label">Localisation</span>
+              <span class="contact-card-value">Verrières-le-Buisson, Île-de-France</span>
+            </div>
+          </div>
+          <a href="https://github.com/timpich07/timpich" target="_blank" rel="noopener" class="contact-card">
+            <span class="contact-ico">💻</span>
+            <div>
+              <span class="contact-card-label">GitHub</span>
+              <span class="contact-card-value">timpich07</span>
+            </div>
+          </a>
+          <a href="CV_Timeo_Bacou_Corbiere.pdf" download class="contact-card contact-card-cv">
+            <span class="contact-ico">📄</span>
+            <div>
+              <span class="contact-card-label">Curriculum Vitae</span>
+              <span class="contact-card-value">Télécharger mon CV</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Loisirs -->
+        <div class="loisirs-block-center">
+          <h4 class="loisirs-title">Centres d'intérêt</h4>
+          <div class="tags-wrap tags-center">
+            <span class="tag">🏎️ Karting</span>
+            <span class="tag">⛷️ Ski compétition</span>
+            <span class="tag">🚵 VTT</span>
+            <span class="tag">🏋️ Sport</span>
+            <span class="tag">💻 Nouvelles technologies</span>
+            <span class="tag">🖥️ Informatique</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2025 Timéo Bacou Corbière — Portfolio BTS SIO SISR</p>
+      <nav class="footer-links" aria-label="Liens rapides footer">
+        <a href="#presentation" class="footer-link">Présentation</a>
+        <a href="#projets" class="footer-link">Projets</a>
+        <a href="#competences" class="footer-link">Compétences</a>
+        <a href="#contact" class="footer-link">Contact</a>
+        <a href="https://github.com/timpich07/timpich" target="_blank" rel="noopener" class="footer-link">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Script JS minimal : menu hamburger + navbar scroll effect -->
+  <script>
+    // === Menu hamburger mobile ===
+    const toggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    toggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('nav-open');
+      toggle.setAttribute('aria-expanded', isOpen);
+    });
+
+    // Fermer le menu quand on clique sur un lien
+    document.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('nav-open');
+        toggle.setAttribute('aria-expanded', false);
+      });
+    });
+
+    // === Navbar : fond opaque au scroll ===
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('navbar-scrolled', window.scrollY > 60);
+    });
+
+    // === Scroll reveal : apparition au défilement ===
+    const revealEls = document.querySelectorAll(
+      '.card, .bts-card, .activite-card, .projet-item, .competence-group, .veille-card, .certif-item'
+    );
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    revealEls.forEach(el => {
+      el.classList.add('reveal');
+      observer.observe(el);
+    });
+  </script>
+
+</body>
+</html>
